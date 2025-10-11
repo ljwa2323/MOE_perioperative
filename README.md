@@ -292,12 +292,6 @@ If you use the code or methods from this project, please cite:
 
 [Please add license information as required]
 
-## Contact
-
-For questions or suggestions, please contact:
-- Email: [your.email@example.com]
-- GitHub Issues: [Project Issue Page]
-
 ## Acknowledgments
 
 - The INSPIRE data group
